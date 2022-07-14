@@ -53,5 +53,5 @@ To embed an image, first use an exclamation mark, next put the alt text in squar
 
 ***
 
-### See the full and original docs here: https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
+**See the full and original docs here:** https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
 
