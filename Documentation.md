@@ -1,0 +1,1 @@
+All Docs on the particular language i'm doing should have notes, ReadMe's and documentation explaining what i'm trying to do, how i've done it and why.
