@@ -1,8 +1,7 @@
 Hey!
 Just gonna be using this repo to "document" my Full Stack web development journey.
 
-- [ ] An uncompleted task
-- [x] Test
+
 ## Course Includes:
 **I'm currently doing a course that includes:**
 - [ ] Front-End Web Development
